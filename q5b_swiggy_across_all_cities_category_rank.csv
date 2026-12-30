@@ -1,0 +1,92 @@
+"city","product_category","order_count","city_rnk"
+"Amritsar","Groceries",11344,1
+"Amritsar","Personal Care",11316,2
+"Amritsar","Dairy",11308,3
+"Amritsar","Fruits & Vegetables",11302,4
+"Amritsar","Beverages",11290,5
+"Amritsar","Household",11283,6
+"Amritsar","Snacks",11231,7
+"Bengluru","Beverages",11433,1
+"Bengluru","Groceries",11386,2
+"Bengluru","Dairy",11373,3
+"Bengluru","Snacks",11221,4
+"Bengluru","Household",11212,5
+"Bengluru","Personal Care",11181,6
+"Bengluru","Fruits & Vegetables",11167,7
+"Chennai","Groceries",11425,1
+"Chennai","Beverages",11357,2
+"Chennai","Snacks",11319,3
+"Chennai","Dairy",11267,4
+"Chennai","Fruits & Vegetables",11183,5
+"Chennai","Household",11132,6
+"Chennai","Personal Care",11042,7
+"Delhi","Dairy",11469,1
+"Delhi","Snacks",11378,2
+"Delhi","Fruits & Vegetables",11313,3
+"Delhi","Groceries",11308,4
+"Delhi","Personal Care",11277,5
+"Delhi","Beverages",11227,6
+"Delhi","Household",11211,7
+"Gurgaon","Household",11471,1
+"Gurgaon","Beverages",11386,2
+"Gurgaon","Dairy",11317,3
+"Gurgaon","Snacks",11311,4
+"Gurgaon","Personal Care",11240,5
+"Gurgaon","Groceries",11156,6
+"Gurgaon","Fruits & Vegetables",11123,7
+"Haridwar","Dairy",11438,1
+"Haridwar","Groceries",11344,2
+"Haridwar","Beverages",11288,3
+"Haridwar","Snacks",11248,4
+"Haridwar","Personal Care",11234,5
+"Haridwar","Household",11220,6
+"Haridwar","Fruits & Vegetables",11186,7
+"Hyderabad","Snacks",11443,1
+"Hyderabad","Beverages",11422,2
+"Hyderabad","Household",11364,3
+"Hyderabad","Dairy",11349,4
+"Hyderabad","Personal Care",11326,5
+"Hyderabad","Groceries",11316,6
+"Hyderabad","Fruits & Vegetables",11261,7
+"Jaipur","Personal Care",11433,1
+"Jaipur","Dairy",11357,2
+"Jaipur","Snacks",11335,3
+"Jaipur","Groceries",11304,4
+"Jaipur","Household",11232,5
+"Jaipur","Beverages",11224,6
+"Jaipur","Fruits & Vegetables",11016,7
+"Kolkata","Groceries",11419,1
+"Kolkata","Household",11351,2
+"Kolkata","Beverages",11350,3
+"Kolkata","Fruits & Vegetables",11334,4
+"Kolkata","Dairy",11291,5
+"Kolkata","Personal Care",11279,6
+"Kolkata","Snacks",11150,7
+"Mumbai","Household",11380,1
+"Mumbai","Dairy",11375,2
+"Mumbai","Fruits & Vegetables",11348,3
+"Mumbai","Personal Care",11345,4
+"Mumbai","Snacks",11291,5
+"Mumbai","Groceries",11194,6
+"Mumbai","Beverages",11145,7
+"Noida","Dairy",11429,1
+"Noida","Groceries",11413,2
+"Noida","Personal Care",11279,3
+"Noida","Household",11268,4
+"Noida","Beverages",11241,5
+"Noida","Snacks",11137,6
+"Noida","Fruits & Vegetables",11102,7
+"Pune","Dairy",11387,1
+"Pune","Snacks",11360,2
+"Pune","Personal Care",11322,3
+"Pune","Household",11285,4
+"Pune","Groceries",11142,5
+"Pune","Fruits & Vegetables",11119,6
+"Pune","Beverages",10965,7
+NULL,"Fruits & Vegetables",7584,1
+NULL,"Groceries",7451,2
+NULL,"Personal Care",7451,2
+NULL,"Household",7446,3
+NULL,"Dairy",7412,4
+NULL,"Snacks",7374,5
+NULL,"Beverages",7282,6

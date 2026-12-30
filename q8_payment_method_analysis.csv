@@ -1,0 +1,6 @@
+"payment_method","total_orders","total_order_share","total_revenue","average_order_value","average_items_count","order_volume_rank"
+"Cash on Delivery",200739,20.07,115108109.25,573.42,10.01,1
+"Debit Card",200038,20.00,114254199.83,571.16,9.99,2
+"Credit Card",199884,19.99,114053022.07,570.60,9.99,3
+"UPI",199882,19.99,114316300.90,571.92,10.01,4
+"Wallet",199457,19.95,113912093.31,571.11,10.00,5
